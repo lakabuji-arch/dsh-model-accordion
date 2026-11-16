@@ -7,7 +7,7 @@ Provider-folded model selector for the DeepSeek Harness (dsh) Web composer.
 - Replaces the composer model seat (`conversation.input.model`) with a provider-folded selector:
   provider groups stay collapsed until opened, and the provider holding the current model opens
   on a fresh menu.
-- Keeps the `0.2.1` seat contract: same seat name, same `inject` face
+- Keeps the `0.2.x` seat contract: same seat name, same `inject` face
   (`available` / `directory` / `load` / `select`), same raw `RemoteResult` handling.
 - **Reasoning effort.** Picking a model submits its catalog-declared default effort; the trigger
   and every model row show the active level; a cell in the menu drills into the levels the model
@@ -36,9 +36,10 @@ Provider-folded model selector for the DeepSeek Harness (dsh) Web composer.
 - A Web profile with the official model-selection package and model-directory service.
 - React 18 supplied by the DSH Web runtime.
 
-This is a Web UI plugin. It does not add a Host service, model provider, vision backend, or model
-catalog. Provider availability and image-session admission remain controlled by DSH and any
-installed provider/vision plugins.
+This is a Web UI plugin with a small host half: it adds no Host service, model provider, vision
+backend, or model catalog, and its host side only registers one `agent/request-error` listener for
+the effort fallback described above. Provider availability and image-session admission remain
+controlled by DSH and any installed provider/vision plugins.
 
 ## Install from a package or repository
 
