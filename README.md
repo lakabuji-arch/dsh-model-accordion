@@ -2,6 +2,14 @@
 
 Provider-folded model selector for the DeepSeek Harness (dsh) Web composer.
 
+> **This repository is the source of truth.** The published npm package embeds a snapshot of this
+> README and of the source comments taken at publish time (`0.4.0`). Documentation fixes land here
+> first and only reach npm with the next release, so when the two disagree — including the
+> description shown on the npm page — **this repository and its `main` branch are authoritative**.
+>
+> **以本仓库为准。** npm 包里的 README 与源码注释是发布瞬间的快照（`0.4.0`），之后修正的文档
+> 只会先落在本仓库；两者不一致时（包括 npm 页面上显示的描述），以这里为准。
+
 ## What it does
 
 - Replaces the composer model seat (`conversation.input.model`) with a provider-folded selector:
